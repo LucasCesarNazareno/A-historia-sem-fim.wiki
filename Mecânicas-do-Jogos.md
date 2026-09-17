@@ -1,6 +1,8 @@
 # Mecânicas do Jogo
 
 O jogo começa no menu inicial. Depois, o jogador acompanha um pequeno dialogo para entender a história e então começa a primeira parte jogável.
+## Conversa com lobo
+O jogador começa dentro de uma caverna, e vai encontrar um lobo, onde irá interagir e começar o dialogo explicando um pouco da situação que está acontecendo. Depois disso o lobo irá pular nele e vai começar a segunda parte do jogo.
 
 ## Voo de Falkor
 
@@ -8,15 +10,14 @@ O jogador controla Falkor e precisa chegar até o castelo da Imperatriz Criança
 
 ## Atreyu no castelo
 
-O jogador controla Atreyu. Ele precisa andar até a porta da Imperatriz Criança e interagir com ela para abrir ela.
+O jogador controla Atreyu. Ele precisa andar até a porta da Imperatriz Criança e interagir com ela para abrir ela. Quando a porta for aberta, os créditos finais serão exibidos e, depois, o jogo voltará para o menu.
 
-Quando a porta for aberta, os créditos finais serão exibidos e, depois, o jogo voltará para o menu.
-
-Controles
-W, A, S e D: movimentação do personagem.
+## Controles
+W, A, S e D: movimentação dos personagens.
 Mouse: movimentação da câmera.
-Interação: utilizada para abrir a porta.
-Conceitos utilizados
+E: Abrir a porta e começar o diálogo.
+
+## Conceitos utilizados
 
 Interação: será feita pelo teclado e mouse para controlar os personagens e a câmera.
 
