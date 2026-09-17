@@ -1,25 +1,33 @@
-# Mecânica do Jogo
+# Mecânicas do Jogo
 
-O jogador controla Falkor e tem que voar até o castelo da Imperatriz Criança, desviando dos meteoros. O personagem tem 3 vidas e perde uma sempre que for atingido por um meteoro. 
+O jogo começa no menu inicial. Depois, o jogador acompanha um pequeno dialogo para entender a história e então começa a primeira parte jogável.
 
-Se perder todas as vidas, os créditos serão exibidos e depois o jogador voltará para o menu. Se chegar perto o suficiente do castelo, vai começar uma cutscene dele chegando ao castelo.
+## Voo de Falkor
 
- Depois disso, o jogador controla Atreyu, que tem que entrar no castelo e abrir uma porta para encontrar a Imperatriz Criança.
+O jogador controla Falkor e precisa chegar até o castelo da Imperatriz Criança, desviando dos meteoros. Falkor terá 3 vidas, sempre que bater em um meteoro, perderá uma vida. Se perder as 3 vidas, os créditos serão exibidos e depois o jogador voltará para o menu.
 
- Depois disso, vai passar os créditos finais.
+## Atreyu no castelo
 
-## Conceitos utilizados
+O jogador controla Atreyu. Ele precisa andar até a porta da Imperatriz Criança e interagir com ela para abrir ela.
 
-- Interação via teclado e mouse: WASD vai controlar os movimentos do Falkor e Atreyu, enquanto o mouse controla a câmera.
+Quando a porta for aberta, os créditos finais serão exibidos e, depois, o jogo voltará para o menu.
 
-- Colisões: Vai detectar a colisão entre o Falkor e os meteoros quando ele for atingido, o que fará o jogador perder uma vida.
+Controles
+W, A, S e D: movimentação do personagem.
+Mouse: movimentação da câmera.
+Interação: utilizada para abrir a porta.
+Conceitos utilizados
 
-- Físicas: Será usada para controlar o movimento dos meteoros.
+Interação: será feita pelo teclado e mouse para controlar os personagens e a câmera.
 
-- Junções: Usaremos para conectar e abrir a porta da sala da princesa.
+Colisões: serão usadas principalmente quando Falkor bater nos meteoros, fazendo o jogador perder uma vida.
 
-- Raycast: Vai detectar quando o jogador chegar perto o suficiente do castelo para iniciar a cutscene.
+Físicas: serão utilizadas no movimento dos meteoros.
 
-- Iluminação: Usaremos para iluminar bem e deixar em destaque no fundo o castelo da princesa.
+Junções: serão utilizadas na porta da Imperatriz, permitindo que ela gire como uma porta normal.
 
-- Orientação a Objeto: A orientação a objetos será utilizada para organizar os scripts do jogo em diferentes classes.
+Raycast: será usado para detectar quando o jogador estiver próximo do castelo ou da porta e permitir a interação.
+
+Iluminação: será usada para iluminar os cenários e destacar lugares importantes, como o castelo e a porta.
+
+Orientação a Objetos: será utilizada na organização dos scripts, separando funções como movimentação, vidas, meteoros e interação com a porta.
